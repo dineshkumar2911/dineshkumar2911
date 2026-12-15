@@ -36,9 +36,6 @@
 
 </div>
 
-### 🚗 [Lightweight Two-Wheeler EV](https://github.com/dineshkumar2911/EV-TWOWHEELER-SIMULINK-MODEL)
-Simulink model with a six-step BLDC motor drive, a 23S13P battery pack and a Battery Management System.
-
 
 </div>
 
