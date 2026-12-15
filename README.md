@@ -27,7 +27,7 @@
 <h2 align="center">⚒️ Tools ⚒️</h2>
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=matlab,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=matlab" />
 
 <br><br>
 
