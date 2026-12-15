@@ -16,7 +16,7 @@
 🌱 I'm currently learning **MATLAB, Simulink and VLSI design**
 
 📫 Reach me on LinkedIn or email
-<a href="https://google.com" target="_blank">
+<a href="https://gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/dineshkumar-s-553199340"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
