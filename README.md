@@ -27,22 +27,12 @@
 <h2 align="center">⚒️ Tools ⚒️</h2>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=matlab,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=matlab,xilinxvivado,verilator,gtkWAVE" />
 </div>
-
----
-
-<h2 align="center">📁 MATLAB Projects</h2>
 
 ### 🚗 [Lightweight Two-Wheeler EV](https://github.com/dineshkumar2911/EV-TWOWHEELER-SIMULINK-MODEL)
 Simulink model with a six-step BLDC motor drive, a 23S13P battery pack and a Battery Management System.
 
----
 
-<h2 align="center">💻 VLSI Projects</h2>
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=dineshkumar2911&show_icons=true&theme=tokyonight" height="150" />
-<img src="https://streak-stats.demolab.com/?user=dineshkumar2911&theme=tokyonight" height="150" />
 </div>
 
