@@ -25,9 +25,17 @@
 ---
 
 <h2 align="center">⚒️ Tools ⚒️</h2>
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=matlab,xilinxvivado,verilator,gtkWAVE" />
+
+<img src="https://skillicons.dev/icons?i=matlab,git,github,vscode" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Xilinx%20Vivado-E8590C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Verilator-2E7D32?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GTKWave-6A1B9A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Simulink-F57C00?style=for-the-badge" />
+
 </div>
 
 ### 🚗 [Lightweight Two-Wheeler EV](https://github.com/dineshkumar2911/EV-TWOWHEELER-SIMULINK-MODEL)
