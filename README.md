@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=dineshkumar2911&style=for-the-badge&color=blue&label=VISITORS" alt="visitors" />
-
 # Welcome to my profile 👋
 
 ### A passionate EEE student interested in EVs, motor drives and VLSI
