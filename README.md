@@ -29,7 +29,7 @@
 <img src="https://img.shields.io/badge/Xilinx%20Vivado-E8590C?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Verilator-2E7D32?style=for-the-badge" />
 <img src="https://img.shields.io/badge/GTKWave-6A1B9A?style=for-the-badge" />
-
+<img src="https://img.shields.io/badge/yosys-F58C00?style=for-the-badge" />
 </div>
 
 </div>
