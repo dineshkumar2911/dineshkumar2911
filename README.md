@@ -24,12 +24,13 @@
 <h2 align="center">⚒️ Tools ⚒️</h2>
 <div align="center">
 <br><br>
-<img src="https://img.shields.io/badge/matlab-#8250DFstyle=for-the-badge" />
-<img src="https://img.shields.io/badge/Simulink-F57C00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Xilinx%20Vivado-E8590C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Verilator-2E7D32?style=for-the-badge" />
-<img src="https://img.shields.io/badge/GTKWave-6A1B9A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/yosys-F58C00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
+<img src="https://img.shields.io/badge/Simulink-F59E0B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Xilinx%20Vivado-DC2626?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Verilator-15803D?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GTKWave-7E22CE?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Yosys-0F766E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </div>
 
 </div>
