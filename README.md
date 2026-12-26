@@ -24,7 +24,7 @@
 <h2 align="center">⚒️ Tools ⚒️</h2>
 <div align="center">
 <br><br>
-<img src="https://img.shields.io/badge/matlab-#8250DF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/matlab-#8250DFstyle=for-the-badge" />
 <img src="https://img.shields.io/badge/Simulink-F57C00?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Xilinx%20Vivado-E8590C?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Verilator-2E7D32?style=for-the-badge" />
